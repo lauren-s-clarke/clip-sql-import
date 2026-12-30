@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+.env.local
+.mypy_cache/
+.obsidian/workspace.json
+*.bak
+*.swo
+out/
+Thumbs.db
