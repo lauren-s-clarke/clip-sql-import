@@ -1,0 +1,1 @@
+Reads CSV rows from clipboard stdin into a temporary SQLite backup table and prints a Markdown summary table with zero external dependencies.
